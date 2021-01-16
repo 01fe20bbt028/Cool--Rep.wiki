@@ -1,4 +1,16 @@
-# Sem 1
-## Engineering Exploration
-### Automatic Items Dispensing Machine
-Project Management
+ |Sl.No| Student Name| Roll No|
+ |-----| ------------|--------|
+ |01|Ramyashree.sh|501|
+ |02|Kadesh|502|
+ |03|Aniruddha|509|
+ |04|Srishti|536|
+
+
+
+
+
+
+
+
+
+
