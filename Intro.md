@@ -6,6 +6,8 @@
  |04|Srishti|536|
 
 
+![Team 06](https://www.adept.co.za/wp-content/uploads/2015/10/Team.jpg)
+
 
 
 
