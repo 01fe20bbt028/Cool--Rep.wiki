@@ -1,1 +1,4 @@
-Welcome to the Cool--Rep wiki!
+# Sem 1
+## Engineering Exploration
+### Automatic Items Dispensing Machine
+Project Management
